@@ -27,11 +27,11 @@ cd ..
 pip install cpymad
 
 git clone https://github.com/pycomplete/NAFFlib
-cd NAFFlib/
-cd NAFFlib/
+cd NAFFlib/NAFFlib/
 make all
 cd ..
 pip install -e .
+cd ..
 
 git clone https://github.com/giadarol/sixtracklib
 cd sixtracklib
