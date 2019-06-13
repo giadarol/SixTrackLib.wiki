@@ -2,9 +2,11 @@ Welcome to the sixtracklib wiki!
 
 [[Particle structure]]
 
-## Installation cheat sheeet:
+## Installation cheat sheet:
 
 ```
+# You will need a recent version on cmake and googletests
+
 . ~/miniconda3/bin/activate 
 
 git clone https://github.com/giadarol/pysixtrack
