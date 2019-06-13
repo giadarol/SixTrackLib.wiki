@@ -2,7 +2,7 @@ Welcome to the sixtracklib wiki!
 
 [[Particle structure]]
 
-Installation cheat sheeet:
+## Installation cheat sheeet:
 
 ```
 . ~/miniconda3/bin/activate 
