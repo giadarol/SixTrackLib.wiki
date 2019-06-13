@@ -1,1 +1,0 @@
-G. Iadarola
