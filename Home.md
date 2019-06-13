@@ -5,7 +5,7 @@ Welcome to the sixtracklib wiki!
 ## Installation cheat sheet:
 
 ```
-# You will need a recent version on cmake and googletests
+# You will need a recent version on cmake and googletest (compiled and installed from source)
 
 . ~/miniconda3/bin/activate 
 
