@@ -37,8 +37,9 @@ git clone https://github.com/giadarol/sixtracklib
 cd sixtracklib
 mkdir build
 cd build/
-cmake .. -DCMAKE_BUILD_TYPE=Release
+cmake ..
 make
+cmake ..
 cd ..
 cd python
 pip install -e .
