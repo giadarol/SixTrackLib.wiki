@@ -3,7 +3,7 @@ Welcome to the sixtracklib wiki!
 [[Particle structure]]
 
 ## Installation cheat sheet:
-
+[More info](https://www.evernote.com/shard/s626/sh/48483787-82a7-4c6a-a6fb-7103092dcdd1/03174b635fe345a0569326419caf9fe4)
 ```
 # You will need a recent version on cmake and googletest (compiled and installed from source)
 
