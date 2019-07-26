@@ -39,7 +39,7 @@ mkdir build
 cd build/
 cmake ..
 make
-cmake ..
+cmake .. # temporary workaround
 cd ..
 cd python
 pip install -e .
