@@ -67,3 +67,5 @@ cd ../../
 
 ```
 
+The python scripts that generate the testdata are in ```sixtracklib/tests/testdata/generators```.
+
