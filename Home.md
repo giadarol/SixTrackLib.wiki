@@ -17,6 +17,9 @@ cd ../build
 
 # Run tests
 make test
+
+# To regenerate the test-data
+make testdata
 ```
 
 ## Installation cheat sheet:
