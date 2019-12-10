@@ -2,6 +2,12 @@ Welcome to the sixtracklib wiki!
 
 [[Particle structure]]
 
+## How to compile and run the tests
+```
+cmake .. -DSIXTRACKL_BUILD_EXAMPLES=ON -DSIXTRACKL_ENABLE_PROGRAMM_TESTS=ON 
+make
+```
+
 ## Installation cheat sheet:
 [More info](https://www.evernote.com/shard/s626/sh/48483787-82a7-4c6a-a6fb-7103092dcdd1/03174b635fe345a0569326419caf9fe4)
 ```
