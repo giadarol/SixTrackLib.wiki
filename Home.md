@@ -4,8 +4,14 @@ Welcome to the sixtracklib wiki!
 
 ## How to compile and run the tests
 ```
+cd build
 cmake .. -DSIXTRACKL_BUILD_EXAMPLES=ON -DSIXTRACKL_ENABLE_PROGRAMM_TESTS=ON 
 make
+# To have the python working:
+cmake ..
+cd ../python
+pip install -e .
+cd ../build
 ```
 
 ## Installation cheat sheet:
